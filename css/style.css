@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  background-color: #f2f2f2;
+  padding: 10px;
+}
+
+.todo-list {
+  background-color: #fff;
+  max-width: 540px;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.todo-list .title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.todo-list .title img {
+  width: 40px;
+  margin-left: 10px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edeef0;
+  padding-left: 20px;
+  border-radius: 30px;
+  margin-bottom: 25px;
+}
+
+.row input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.row button {
+  border: none;
+  outline: none;
+  padding: 16px 30px;
+  background: #ff5945;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 40px;
+  transition: background 0.3s ease;
+}
+
+.row button:hover {
+  background: #e34b39;
+}
+
+ul li {
+  list-style: none;
+  font-size: 18px;
+  padding: 12px 8px 12px 50px;
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+  transition: 0.2s;
+}
+
+ul li::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 12px;
+  width: 28px;
+  height: 28px;
+  background-image: url('../image/unchecked.png');
+  background-size: cover;
+  background-position: center;
+}
+
+ul li.checked {
+  text-decoration: line-through;
+  color: #888;
+}
+
+ul li.checked::before {
+  background-image: url('../image/checked.png');
+}
+
+ul li span {
+  position: absolute;
+  right: 15px;
+  top: 5px;
+  cursor: pointer;
+  text-align: center;
+  font-size: 25px;
+  color: #ff5945;
+  transition: color 0.2s;
+}
+
+ul li span:hover {
+  color: #e34b39;
+}
